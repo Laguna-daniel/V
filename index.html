@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
     <title>✨ Un Detalle Espacial ✨</title>
     <link rel="stylesheet" href="styles.css" />
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
@@ -13,18 +13,26 @@
 
     <div id="canvas-container"></div>
 
-    <!-- Overlay de vidrio que aparece al abrir -->
+    <!-- Overlay de vidrio -->
     <div id="glass-overlay"></div>
 
-    <!-- Partículas de confeti (ocultas) -->
+    <!-- Partículas de confeti -->
     <div id="confetti-container"></div>
+
+    <!-- Indicador de carga -->
+    <div id="loading-screen">
+        <div class="loader"></div>
+        <p>Cargando universo...</p>
+    </div>
 
     <div id="ui-container">
         <div id="piropo-wrapper">
-            <h1 id="piropo" class="oculto">✨ La comida que queria eres tu.
-                por que tienes todos los gustos que me encantan💜</h1>
+            <h1 id="piropo" class="oculto">✨ Ni en el espacio entero hay una estrella que brille tanto como tú. 💜</h1>
         </div>
-        <div id="click-hint">⬇️ Haz clic en la carta ⬇️</div>
+        <div id="click-hint">
+            <span class="icon">👆</span>
+            <span class="text">Toca la carta</span>
+        </div>
     </div>
 
     <script src="script.js"></script>
